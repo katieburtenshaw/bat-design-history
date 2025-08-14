@@ -1,107 +1,75 @@
 ---
-title: Test
-description: Work to define our definition of a course
-date: 2018-05-24
+title: Publish Accredited Provider Naming Policy 
+description: Design of and implementation plan for accredited provider naming policy on Publish 
+date: 2025-08-14
 tags:
   - courses
+  - publish
+  - provider name
+  - policy
 ---
 
-- [Slide deck](https://docs.google.com/presentation/d/1QgjOu_xpzZGDP_ylMIKzDL8CgW1TvtVKICb0P8YiTWQ/edit?usp=sharing)
-- [BATSA-287](https://dfedigital.atlassian.net/browse/BATSA-287)
-- [Initial UCAS analysis](https://docs.google.com/document/d/1mhfEWuCosHZYPAsJkrYnFUHfule8mLrA9yMpTXg4Gco/edit?usp=sharing)
-- [Hypotheses by Ray Khan](https://docs.google.com/document/d/1AoXjU4hh56ql_YgS1NonMvT60laBtNx_vW7TiIo14vE/edit?usp=sharing)
+The Publish teacher training courses (Publish) team wanted to address inaccuracies and inconsistencies in provider naming practices on the Publish service. The aim was to do this by designing and introducing a provider naming policy. The desired outcome was reduced confusion for candidates when searching for courses and trying to understand provider relationships.   
 
-## Why are we questioning this?
+During this process, the Register of training providers (RoTP) service was also launched. This new Register aims to address common data challenges faced by the Department for Education (DfE) and the Becoming a teacher (BAT) service line. DfE services often require access to accurate and up-to-date data on training providers. However, teams frequently encounter issues such as:   
 
-We asked providers for their business studies courses using a spreadsheet.
+* difficulty sourcing data from multiple sources, leading to inefficiencies   
+* outdated or inconsistent data that we cannot fully trust   
+* the need to clean and standardise data before services can use it effectively   
 
-What we got back from providers was inconsistent. Providers had different ideas about what a course was.
+Candidates also find provider relationships confusing, and inconsistencies in naming mean they can struggle to understand who is responsible for their training, or to compare different providers.    
 
-When we looked at UCAS course data we found a similar picture.
+To design the provider naming policy, we therefore:   
 
-When we asked providers about this, we found that they wanted a clear definition from us.
+* considered the Register of training providers   
+* identified existing issues with provider naming   
+ 
+## Overview 
 
-Our definition will affect what we show to candidates and what providers need to manage.
+During the process, the naming policy was divided into rules for accredited providers, and rules for training partners. When analysing the impact of these two sets of rules, we discovered that the training partner rules would have a significant impact. Consequently, we decided to run further consultation of the training partner naming rules before implementation and planned to implement just the accredited provider rules in September 2025 during roll over.   
 
-## Questions we asked
+This policy for accredited provider names is for Becoming a Teacher (BaT) services, including:  
 
-Should this be one search result or two?
+* Publish teacher training courses  
+* Find teacher training courses  
+* Apply for teacher training  
+* Manage teacher training applications  
+* Register trainee teachers  
+* Register of training providers  
 
-What will training providers manage?
 
-What’s the difference between:
+This policy outlines how accredited providers should name themselves when creating accounts on these services.    
 
-- A full time course vs a part time one
-- A course from the same provider, for the same subject but with a different accrediting provider
-- A course with a salary vs one without
-- A course offering a PGCE with QTS vs one with only a QTS
+ 
 
-## Examples of the problem
+The purpose of this policy is to improve the data consistency between BaT services, reduce confusion for candidates on services, and to promote adherence to ITT criteria regarding provider relationships. This policy also reinforces the aims of the Register of training providers. 
 
-![Screenshot of private beta search results. Two very similar search results in private beta. One is full time and one is part time.](/publish-teacher-training-courses/ucas-examples/private-beta-problem-01.png)
+ 
 
-Two very similar search results in private beta. One is full time and one is part time.
+## The Policy 
 
-![Screenshot of private beta search results. Two identical search results in private beta. One is PGCE with QTS, the other is QTS only.](/publish-teacher-training-courses/ucas-examples/private-beta-problem-02.png)
+ 
 
-Two identical search results in private beta. One is PGCE with QTS, the other is QTS only.
+* Accredited providers must use their operating name as published here: [List of providers accredited to deliver ITT from September 2024 - GOV.UK](https://www.gov.uk/government/publications/accredited-initial-teacher-training-itt-providers/list-of-providers-accredited-to-deliver-itt-from-september-2024#contents).  
 
-![Screenshot of UCAS search results. A similar problem with UCAS – 6 courses, one per school.](/publish-teacher-training-courses/ucas-examples/ucas-problem-01.png)
+  * If there is a reason why the operating name cannot be used, then legal names may be used instead.   
 
-A similar problem with UCAS – 6 courses, one per school.
+* Accredited providers must use the same name across all DfE services.  
 
-![Screenshot of UCAS search results. Another UCAS example – four courses, different accrediting providers, two salaried and two unsalaried.](/publish-teacher-training-courses/ucas-examples/ucas-problem-02.png)
 
-Another UCAS example – four courses, different accrediting providers, two salaried and two unsalaried.
+If there are inaccuracies in the published list, providers should contact the DfE through itt.accreditation@education.gov.uk to amend these. 
 
-## What makes a good search result?
+ 
+## Next Steps 
 
-Users compare search results to find courses that meet their needs.
+ 
+The policy will be used by support colleagues and the Publish team to correct existing issues with provider names and guide correct practice when creating new providers.   
 
-Search results must be distinct, and the differences between them must be clear.
 
-## A search result is…
+Accredited providers on the service who are impacted by the policy will be emailed by the team to inform them of the policy, given a choice of operating or legal name, and told the time period after which this change will be made. 
+ 
 
-A \[subject\] and a \[training provider\].
+## Relevant Links 
 
-For example:
-
-- Chemistry at UCL, University College London
-- Chemistry at Calthorpe Park Fleet
-- Chemistry at University of Sussex
-
-It’s a decision about what to study and who delivers the training.
-
-Further decisions are options that relate to what that provider offers.
-
-### Make options clear
-
-Each search result must show what options are available.
-
-The course page becomes a space for providers to explain to candidates the differences between those options.
-
-When applying for a course the options decision becomes explicit and candidates can make an informed choice.
-
-[Example search results](https://search-and-compare-beta.herokuapp.com/history/variants)
-
-## What this means
-
-We will have one page representing many UCAS courses.
-
-We need to map UCAS course data to our definition.
-
-We will have fewer courses, meaning fewer results for candidates to look through and fewer courses for providers to manage in our tool.
-
-## What next
-
-We’ve created these designs based on UCAS course data and existing user research.
-
-We need to validate and iterate them with users and training providers.
-
-We will use our course definition to create the data models and user interface for managing courses.
-
-This will inform iterations to our candidate course page.
-
-*[PGCE]: Postgraduate certificate in education
-*[QTS]: Qualified teacher status
-*[UCAS]: Universities and colleges admissions service
+ 
+[Register of training providers - Becoming a teacher design history - Department for Education](https://becoming-a-teacher.design-history.education.gov.uk/register-of-training-providers/)
